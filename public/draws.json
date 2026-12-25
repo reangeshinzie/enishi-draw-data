@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-24T19:11:52Z",
+  "updatedAt": "2026-12-25T18:58:44Z",
   "draws": [
     {
       "game": "loto6",
@@ -1347,6 +1347,24 @@
       ],
       "bonusNumbers": [
         39
+      ]
+    },
+    {
+      "game": "loto7",
+      "drawNumber": 709,
+      "drawDate": "2026-12-25",
+      "mainNumbers": [
+        2,
+        6,
+        12,
+        14,
+        28,
+        29,
+        33
+      ],
+      "bonusNumbers": [
+        20,
+        34
       ]
     }
   ]
